@@ -34,6 +34,7 @@
 
 **Problems & Solutions:**
    During this project, I encountered the error "host unreachable" while running first tests. After pinging both machines with their IP, I saw that Windows pinged itself without problems while Linux repeated its error. <br>
-   After some research, I found out that the problem was the NAT card being active. While in Windows it didn't cause any problem, in Linux it caused the "host unreachable" error, and after quickly <br>
-   fixing the issue, I restarted the VMs and pinged them again. Everything worked fine after this improvement.
+   After some research, I found out that the problem was the NAT card being active. <br>
+   While in Windows it didn't cause any problem, in Linux it caused the "host unreachable" error, and after quickly fixing the issue, I restarted the VMs and pinged them again. <br>
+   Everything worked fine after this improvement.
   
