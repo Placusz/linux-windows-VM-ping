@@ -16,7 +16,7 @@
   - ICMP (ping)
 
 **Config:**
-  1: Set up 2 VMs in Virtualbox, 1 for Windows and 1 for Linux.
+  1: Set up 2 VMs in Virtualbox, 1 for Windows and 1 for Linux. <br>
   2: Change the network to **Host-Only Adapter*
   3: Setting up IPs:
     - `10.10.10.11` for Windows.
