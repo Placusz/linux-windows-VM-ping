@@ -16,12 +16,12 @@
   - ICMP (ping)
 
 **Config:**
-  1: Set up 2 VMs in Virtualbox, 1 for Windows and 1 for Linux.< br / >
-  2: Change the network to **Host-Only Adapter*< br / >
-  3: Setting up IPs:< br / >
-    - `10.10.10.11` for Windows.< br / >
-    - `10.10.10.10` for Linux.< br / >
-  4: Communication test with `ping`< br / >
+  1: Set up 2 VMs in Virtualbox, 1 for Windows and 1 for Linux.
+  2: Change the network to **Host-Only Adapter*
+  3: Setting up IPs:
+    - `10.10.10.11` for Windows.
+    - `10.10.10.10` for Linux.
+  4: Communication test with `ping`
 
 **screens:**
 
@@ -33,7 +33,7 @@
 
 
 **Problems & Solutions:**
-   During this project, I encountered the error "host unreachable" while running first tests. After pinging both machines with their IP, I saw that Windows pinged itself without problems while Linux repeated its error.< br / >
-   After some research, I found out that the problem was the NAT card being active. While in Windows it didn't cause any problem, in Linux it caused the "host unreachable" error, and after quickly< br / >
+   During this project, I encountered the error "host unreachable" while running first tests. After pinging both machines with their IP, I saw that Windows pinged itself without problems while Linux repeated its error.
+   After some research, I found out that the problem was the NAT card being active. While in Windows it didn't cause any problem, in Linux it caused the "host unreachable" error, and after quickly
    fixing the issue, I restarted the VMs and pinged them again. Everything worked fine after this improvement.
   
